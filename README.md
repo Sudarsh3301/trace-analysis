@@ -1,8 +1,17 @@
-# Agentic Failure Attribution: a study of what agent traces do and don't tell you
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/banner-dark.svg">
+  <img alt="What agent traces don't tell you: knowing the task predicts failure (AUROC 0.86) better than reading the trace" src="docs/figures/banner-light.svg" width="100%">
+</picture>
 
-**Interactive site: [sudarsh3301.github.io/trace-analysis](https://sudarsh3301.github.io/trace-analysis/)** · conversations with Jev annotations: [Hugging Face dataset](https://huggingface.co/datasets/JoyboyXoXo/agentic-failure-attribution-traces)
+<p align="center">
+  <a href="https://sudarsh3301.github.io/trace-analysis/"><img alt="Interactive site" src="https://img.shields.io/badge/interactive_site-open-1f6feb?style=flat-square"></a>
+  <a href="https://huggingface.co/datasets/JoyboyXoXo/agentic-failure-attribution-traces"><img alt="Hugging Face dataset" src="https://img.shields.io/badge/dataset-Hugging_Face-ffcc4d?style=flat-square"></a>
+  <img alt="7,760 runs" src="https://img.shields.io/badge/runs-7%2C760-555?style=flat-square">
+  <img alt="20 models" src="https://img.shields.io/badge/models-20-555?style=flat-square">
+  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-555?style=flat-square">
+</p>
 
-**Knowing the task predicts agent failure better than reading the trace.**
+# Agentic Failure Attribution
 
 I tested the signals agent-monitoring tools read (tool calls, documents fetched, an LLM judging each
 step, user complaints) against **7,760 real outcomes from 20 AI models** on public
