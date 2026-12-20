@@ -97,10 +97,10 @@ tests/
 
 | | |
 |---|---|
-| ![Run Viewer](docs/screenshots/run-viewer.png) | **Run Viewer** — the semantic trace over agent steps, with the timeline, event detail, and evaluation panes below. |
-| ![DecisionScope Lab](docs/screenshots/decision-lab.png) | **DecisionScope Lab** — original vs. perturbed judgments, per-dimension drift, and phase flips. |
-| ![Evaluations](docs/screenshots/evaluations.png) | **Evaluations** — the threshold explorer over a labelled dataset. |
-| ![Dashboard](docs/screenshots/dashboard.png) | **Dashboard** — totals, latency, and interesting events. |
+| ![Run Viewer](screenshots/run-viewer.png) | **Run Viewer** — the semantic trace over agent steps, with the timeline, event detail, and evaluation panes below. |
+| ![DecisionScope Lab](screenshots/decision-lab.png) | **DecisionScope Lab** — original vs. perturbed judgments, per-dimension drift, and phase flips. |
+| ![Evaluations](screenshots/evaluations.png) | **Evaluations** — the threshold explorer over a labelled dataset. |
+| ![Dashboard](screenshots/dashboard.png) | **Dashboard** — totals, latency, and interesting events. |
 
 ---
 

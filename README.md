@@ -120,7 +120,7 @@ Failure predictors for agents are often evaluated on new agents but *seen tasks*
 for example, holds out one agent configuration at a time while every agent attempts the full
 task pool, and reports no per-task baseline ([arXiv:2609.02783](https://arxiv.org/abs/2609.02783)).
 On τ-bench banking, that baseline alone reaches AUROC 0.86, and the trace adds nothing to it.
-We do not claim other papers' numbers are inflated — their benchmarks and metrics differ — only
+I do not claim other papers' numbers are inflated — their benchmarks and metrics differ — only
 that **a task-prior baseline should be reported** before crediting the trace.
 
 Dissatisfaction-based monitoring (detecting user pushback, then tracing back to a cause, as in
