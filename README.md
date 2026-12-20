@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/banner-dark.svg">
-  <img alt="What agent traces don't tell you: knowing the task predicts failure (AUROC 0.86) better than reading the trace" src="docs/figures/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <img alt="What agent traces don't tell you. Pass grid of 20 models on 97 tau-bench tasks, hardest first: whole columns fail together, so the task predicts failure (AUROC 0.86) better than the trace." src="assets/readme/hero-light.svg" width="100%">
 </picture>
 
 <p align="center">
